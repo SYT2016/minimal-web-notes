@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+    <title>极简网页笔记</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="header">
+        <span class="title">📝 极简笔记</span>
+        <span id="note-count" class="count-badge">0 条</span>
+    </div>
+
+    <div class="toolbar">
+        <button id="btn-export" class="btn btn-export">📥 导出Word</button>
+        <button id="btn-clear" class="btn btn-clear">🗑️ 一键清空</button>
+    </div>
+
+    <!-- 错误提示：用 hidden 类控制显示 -->
+    <div id="error-tip" class="error-tip hidden"></div>
+
+    <div class="container">
+        <div id="note-list">
+            <div id="loading-tip" class="empty-tip">正在读取数据...</div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
