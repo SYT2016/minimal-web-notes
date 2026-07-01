@@ -27,6 +27,14 @@
 - 点击"导出 Word"生成复习文档
 - 在 Word 里标记"是否学会"进行复习管理
 
+使用教程：
+
+
+https://github.com/user-attachments/assets/c9cbfe7a-45f6-4af9-8dfc-51f7211aa923
+
+
+
+
 ## 文件结构
 
 ```
